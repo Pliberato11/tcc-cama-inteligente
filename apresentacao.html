@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projeto Cama Inteligente: protótipo de leito hospitalar para monitoramento de peso e movimentação.">
+  <title>Cama Inteligente | Projeto de TCC</title>
+  <link rel="stylesheet" href="apresetacao.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio"><span class="brand-mark">✚</span> Cama <b>Inteligente</b></a>
+    <nav aria-label="Navegação principal">
+      <a href="#projeto">Projeto</a><a href="#funcionamento">Funcionamento</a>
+      <a href="#componentes">Componentes</a><a href="#equipe">Equipe</a>
+    </nav>
+  </header>
+  <main>
+
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <span class="eyebrow"><i></i> O NOSSSO TRABALHO · MECATRÔNICA</span>
+        <h1>Tecnologia com<br>precisão e <em>cuidado.</em></h1>
+        <p>Com preocupação na saúde e conforto dos pacientes, foi estudado o conceito de um leito monitorado para cuidado tanto hospitalar quando doméstico</p>
+        <a class="button" href="#projeto">Conheça o projeto <span>↓</span></a>
+      </div>
+      <div class="hero-visual">
+        <img src="img/imagem-tcc.png" alt="Imagem gerada por IA para representar o trabalho" title="Representação do projeto - Imagem gerada por IA">
+      </div>
+      <div class="hero-bottom"><span>01 — INOVAÇÃO E TECNOLOGIA</span><span>ROLE PARA EXPLORAR ↓</span></div>
+    </section>
+
+    <section class="section intro-section" id="projeto">
+      <div class="section-label">01 / SOBRE O PROJETO</div>
+      <div class="intro-grid">
+        <div><h2>Mais informação.<br><em>Mais cuidado.</em></h2></div>
+        <div class="intro-text">
+          <p class="lead">Cama Inteligente</p>
+          <p>O trabalho consiste na protipagem de um leito sensoriado para tratar acamados que sofrem de situações como epilepcia ou estado de coma, não podendo ter muita liberdade na movimentação.</p>
+          <p>Através dos sensores de peso e de um acelerômetro, ambos hospedados em um Arduino, é possível verificar o peso sobre a cama e sua movimentação no leito.</p>
+        </div>
+      </div>
+
+      <div class="objective-card">
+        <div class="objective-icon">◎</div>
+        <div><span>OBJETIVO</span><p>Auxiliar os cuidadores que sofrem com alta carga de trabalho e faltam com atenção em determinados cenários; garantir o conforto e segurança daqueles que estão sendo cuidados.</p></div>
+      </div>
+    </section>
+
+    <section class="section process-section" id="funcionamento">
+      <div class="section-label">02 / COMO FUNCIONA</div>
+      <div class="section-heading"><h2>A lógica do<em> circuito.</em></h2><p>O funcionamento do protótipo acontece por meio da integração entre sensores, programação e visualização dos dados.</p></div>
+      <div class="steps">
+        <article class="step"><div class="step-number">01</div><div class="step-icon">⌁</div><h3>Inicialização</h3><p>Ao iniciar o sistema, a programação no Arduino coloca as células de carga em processo de calibração.</p></article>
+        <div class="step-arrow">→</div>
+        <article class="step"><div class="step-number">02</div><div class="step-icon">◎</div><h3>Leitura dos sensores</h3><p>Após a tara, as células de carga realizam a leitura da massa exercida sobre a estrutura. O acelerômetro coleta dados de aceleração.</p></article>
+        <div class="step-arrow">→</div>
+        <article class="step"><div class="step-number">03</div><div class="step-icon">▤</div><h3>Exibição dos dados</h3><p>As informações obtidas são apresentadas no display LCD 16x2, permitindo acompanhar a massa e a aceleração medidas.</p></article>
+      </div>
+
+      <div class="note"><span>!</span><p>O protótipo é um projeto acadêmico de monitoramento e não substitui equipamentos hospitalares certificados nem a avaliação de profissionais de saúde.</p></div>
+    </section>
+
+    <section class="section components-section" id="componentes">
+      <div class="section-label">03 / COMPONENTES</div>
+      <div class="section-heading"><h2>As peças por trás<br>da <em>ideia.</em></h2><p>Componentes eletrônicos responsáveis pela coleta, processamento e apresentação das informações.</p></div>
+      <div class="component-grid">
+        <article class="component-card"><div class="component-art arduino-art"><div class="board"><span>UNO</span><i></i><b></b></div></div><div class="component-info"><span class="component-tag">CONTROLE</span><h3>Arduino Uno</h3><p>Placa responsável por executar a programação e coordenar a comunicação com os sensores e o display.</p></div></article>
+        <article class="component-card"><div class="component-art load-art"><div class="load-cell"><span></span><i></i><b></b></div></div><div class="component-info"><span class="component-tag">MEDIÇÃO DE PESO</span><h3>Células de carga</h3><p>Sensoras que captam a força aplicada sobre a estrutura e permitem estimar a massa apoiada no leito.</p></div></article>
+        <article class="component-card"><div class="component-art mpu-art"><div class="chip"><span>MPU</span><b>6050</b><i></i></div></div><div class="component-info"><span class="component-tag">MOVIMENTAÇÃO</span><h3>Acelerômetro MPU 6050</h3><p>Componente que mede a aceleração nos eixos e fornece dados relacionados à movimentação e inclinação.</p></div></article>
+        <article class="component-card"><div class="component-art lcd-art"><div class="lcd"><div> CAMA INTELIGENTE</div><strong>68.4 kg&nbsp;&nbsp; 0.9 m/s²</strong></div></div><div class="component-info"><span class="component-tag">VISUALIZAÇÃO</span><h3>Display LCD 16x2</h3><p>Tela utilizada para apresentar os valores medidos pelo sistema de forma direta e acessível.</p></div></article>
+      </div>
+    </section>
+
+    <section class="team-section" id="equipe">
+      <div class="team-inner">
+        <div class="section-label">04 / ENVOLVIDOS</div>
+        <div class="section-heading"><h2>Quem quer,<br>faz <em>acontecer.</em></h2><p>O desenvolvimento reúne diferentes responsabilidades, da montagem e programação à pesquisa e documentação.</p></div>
+        <div class="team-grid">
+          <article class="member"><div class="avatar">AO</div><h3>André de Oliveira</h3><p>Soldador · Revisor da monografia · Desenvolvedor do protótipo</p></article>
+          <article class="member"><div class="avatar">JV</div><h3>João Henrique Vilaça da Silva</h3><p>Programador · Revisor da monografia · Desenvolvedor do protótipo</p></article>
+          <article class="member"><div class="avatar">PL</div><h3>Pedro Henrique Lavorente Liberato</h3><p>Revisor da monografia · Desenvolvedor do protótipo · Pesquisas de campo · Web Developer</p></article>
+          <article class="member"><div class="avatar">VS</div><h3>Valter Kauan Nogueira de Souza</h3><p>Programador · Desenvolvedor do protótipo · Pesquisa de mercado · Web Developer</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#inicio"><span class="brand-mark">✚</span> Cama <b>Inteligente</b></a><p>Projeto de Trabalho de Conclusão de Curso · Mecatrônica</p><a class="back-top" href="#inicio">Voltar ao topo ↑</a></footer>
+</body>
+</html>
